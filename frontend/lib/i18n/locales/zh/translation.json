@@ -1,0 +1,550 @@
+{
+  "welcome": "欢迎使用 Poco",
+  "description": "多服务 AI 智能体执行平台",
+  "home": "首页",
+  "language": "语言",
+  "sidebar": {
+    "newTask": "新建任务",
+    "search": "搜索",
+    "library": "能力",
+    "projects": "项目",
+    "newProject": "新建项目",
+    "newProjectPrompt": "请输入项目名称：",
+    "addProject": "添加项目",
+    "allTasks": "任务清单",
+    "filterTasks": "筛选任务",
+    "settings": "设置",
+    "deleteTask": "删除任务",
+    "rename": "重命名",
+    "moveToProject": "移动到项目",
+    "delete": "删除",
+    "shareTitle": "与好友分享 Poco",
+    "shareDesc": "各得 500 积分",
+    "user": "用户",
+    "removeFromProject": "移出项目",
+    "plan": "专业版"
+  },
+  "header": {
+    "workspace": "Poco 1.0",
+    "switchWorkspace": "切换工作区",
+    "notifications": "通知",
+    "more": "更多"
+  },
+  "hero": {
+    "title": "我能为你做什么？",
+    "subtitle": "分配一个任务，或提出任何问题。",
+    "attachFile": "添加附件",
+    "voiceInput": "语音输入",
+    "send": "发送",
+    "placeholder": "分配一个任务或提出任何问题",
+    "tools": "将你的工具连接到 Poco",
+    "importLocal": "从本地文件导入",
+    "importFigma": "从 Figma 导入 (即将推出)",
+    "connect": "连接",
+    "configure": "配置",
+    "comingSoon": "即将推出",
+    "modes": {
+      "task": "任务",
+      "taskHelp": "一次性执行，适合大多数问题。",
+      "plan": "分步执行",
+      "planHelp": "先生成可执行计划，确认后再按步骤执行（适合复杂问题）。",
+      "scheduled": "定时任务",
+      "scheduledHelp": "按 Cron 自动触发执行，可复用工作区。",
+      "planPlaceholder": "描述一个复杂任务，我会先输出执行计划，等你确认后再开始执行…",
+      "planPrefix": "请先输出一个清晰可执行的计划（分步骤、带检查点），不要直接执行。等我确认后，再按步骤执行。\\n\\n任务：{{prompt}}"
+    },
+    "repo": {
+      "toggle": "仓库设置",
+      "dialogTitle": "仓库设置",
+      "urlLabel": "GitHub 链接",
+      "urlPlaceholder": "例如：https://github.com/org/repo",
+      "branchLabel": "分支",
+      "branchPlaceholder": "例如：main"
+    },
+    "toasts": {
+      "uploadSuccess": "文件上传成功",
+      "uploadFailed": "文件上传失败",
+      "fileTooLarge": "文件过大，最大支持 100MB"
+    },
+    "mcpSelector": {
+      "title": "选择 MCP 服务器",
+      "description": "选择此任务要启用的 MCP 服务器。未安装的服务器不会显示。",
+      "loading": "加载中...",
+      "noServers": "没有已安装的 MCP 服务器。请先在 MCP 页面安装服务器。",
+      "selected": "已选择 {{count}}/{{total}} 个服务器",
+      "cancel": "取消",
+      "confirm": "确认"
+    }
+  },
+  "prompts": {
+    "createSlides": "制作幻灯片",
+    "createWebsite": "创建网站",
+    "developApp": "开发应用",
+    "design": "设计",
+    "more": "更多"
+  },
+  "hints": {
+    "send": "发送",
+    "newLine": "换行",
+    "separator": "，"
+  },
+  "mocks": {
+    "projects": {
+      "newProject": "新项目"
+    },
+    "timestamps": {
+      "twoMinutesAgo": "2 分钟前",
+      "oneHourAgo": "1 小时前",
+      "justNow": "刚刚"
+    }
+  },
+  "message": {
+    "status": {
+      "sending": "发送中",
+      "sent": "已发送",
+      "streaming": "生成中",
+      "completed": "完成",
+      "failed": "失败"
+    }
+  },
+  "chat": {
+    "newChat": "新对话",
+    "continueChat": "继续对话",
+    "emptyState": "开始一个新对话",
+    "emptyStateDesc": "输入消息开始与 AI 助手对话",
+    "stopGenerating": "停止生成",
+    "regenerate": "重新生成",
+    "model": "模型",
+    "tokens": "令牌",
+    "duration": "耗时",
+    "executionTitle": "AI 执行",
+    "inputPlaceholder": "Enter 发送，Shift + Enter 换行",
+    "askUserTitle": "需要你的确认",
+    "askUserSubmit": "提交",
+    "askUserOtherPlaceholder": "请输入具体内容",
+    "askUserOtherOption": "其他",
+    "askUserRequired": "请回答所有问题后再提交",
+    "askUserSubmitted": "已提交答案",
+    "askUserFailed": "提交失败，请重试",
+    "askUserTimeout": "剩余 {{seconds}} 秒",
+    "askUserPrevious": "上一题",
+    "askUserNext": "下一题",
+    "askUserGoTo": "第 {{index}} 题",
+    "askUserProgress": "{{current}} / {{total}} 题",
+    "internalContextInjected": "内部上下文已注入",
+    "internalContextSubtitle": "来自技能/系统/工具的消息（不代表你的输入）",
+    "internalContextView": "查看（{{count}}）",
+    "internalContextHide": "收起",
+    "internalContextCopy": "复制",
+    "thinkingTitle": "思考过程",
+    "toolExecution": "工具执行",
+    "input": "输入",
+    "output": "输出",
+    "scrollToLatestMessage": "跳转到最新消息"
+  },
+  "status": {
+    "pending": "待处理",
+    "running": "进行中",
+    "completed": "已完成",
+    "failed": "失败",
+    "loading": "加载中...",
+    "progress": "进度"
+  },
+  "fileChanges": {
+    "title": "文件更改",
+    "noChanges": "暂无文件更改",
+    "lines": "行",
+    "files": "个文件",
+    "added": "新增",
+    "modified": "修改",
+    "deleted": "删除",
+    "renamed": "重命名",
+    "showDiff": "查看 Diff",
+    "hideDiff": "隐藏 Diff"
+  },
+  "todo": {
+    "title": "任务列表",
+    "pending": "待处理",
+    "inProgress": "进行中",
+    "completed": "已完成"
+  },
+  "mcp": {
+    "title": "MCP 服务器",
+    "connected": "已连接",
+    "disconnected": "已断开",
+    "error": "错误"
+  },
+  "mobile": {
+    "chat": "对话",
+    "artifacts": "产物",
+    "status": "状态"
+  },
+  "artifacts": {
+    "empty": {
+      "creating": "Poco 正在创造中...",
+      "working": "Agent is working on your task",
+      "noChanges": "暂无文件变更",
+      "description": "AI 执行产生的文件变更将在此处展示"
+    },
+    "viewer": {
+      "loadingEngine": "正在加载预览引擎...",
+      "loadingDoc": "正在读取文档...",
+      "fetchError": "无法获取文档内容",
+      "retry": "重试",
+      "selectFile": "请从右侧选择文件进行预览",
+      "supportedFormats": "支持 PDF、Office 文档及常见图片格式",
+      "processing": "文件处理中",
+      "notSupported": "该格式暂不支持预览",
+      "openInNewWindow": "新窗口打开",
+      "downloadOriginal": "下载原文件"
+    },
+    "summary": {
+      "total": "总计",
+      "added": "新增",
+      "modified": "修改",
+      "deleted": "删除",
+      "renamed": "重命名",
+      "lineChanges": "行变更"
+    }
+  },
+  "search": {
+    "placeholder": "搜索任务、项目、消息...",
+    "tasks": "任务",
+    "projects": "项目",
+    "messages": "消息",
+    "noResults": "未找到结果"
+  },
+  "library": {
+    "title": "能力",
+    "subtitle": "管理您的技能、插件和定时任务",
+    "comingSoon": "即将推出",
+    "skillsStore": {
+      "title": "Skills Store",
+      "description": "浏览和安装社区贡献的 AI 技能",
+      "feature1": "丰富的技能库",
+      "feature2": "一键安装",
+      "feature3": "自定义配置",
+      "action": "浏览技能",
+      "install": "安装",
+      "uninstall": "卸载",
+      "installed": "已安装",
+      "notInstalled": "未安装",
+      "hasConfig": "可配置"
+    },
+    "mcpInstall": {
+      "title": "MCP 安装",
+      "description": "管理和配置 Model Context Protocol 服务器",
+      "feature1": "快速部署 MCP 服务器",
+      "feature2": "可视化管理",
+      "feature3": "实时监控",
+      "action": "管理服务器"
+    },
+    "envVars": {
+      "title": "环境变量",
+      "description": "集中管理技能和 MCP 服务器使用的 API Key 与密钥。",
+      "copied": "已复制到剪贴板",
+      "copy": "复制",
+      "copyError": "复制失败",
+      "valuePlaceholder": "请输入值",
+      "required": "必填",
+      "secretLabel": "敏感",
+      "save": "保存",
+      "saving": "保存中...",
+      "otherTitle": "已有变量",
+      "empty": "暂未配置任何环境变量",
+      "addTitle": "新增环境变量",
+      "editTitle": "更新环境变量",
+      "overrideTitle": "覆盖系统变量",
+      "addDescription": "输入键值对，API Key 请勾选敏感显示。",
+      "keyLabel": "变量名",
+      "valueLabel": "变量值",
+      "valueCreateHint": "不会显示旧值；请输入要设置的新值",
+      "valueUpdateHint": "不会显示旧值；留空表示不修改当前值",
+      "descriptionLabel": "备注",
+      "descriptionPlaceholder": "可填写变量用途",
+      "secretToggle": "隐藏值（API Key）",
+      "secretHelp": "环境变量不会在前端展示明文，只能重新设置",
+      "addButton": "添加变量",
+      "refresh": "刷新",
+      "systemHint": "系统变量仅展示是否已设置；可通过创建同名个人变量来覆盖",
+      "userHint": "个人变量不会在前端展示明文；更新时请输入新值（留空表示不修改）",
+      "status": {
+        "set": "已设置",
+        "unset": "未设置",
+        "overridden": "已被个人覆盖",
+        "overridesSystem": "覆盖系统"
+      },
+      "actions": {
+        "override": "覆盖",
+        "editOverride": "更新个人值",
+        "edit": "更新"
+      },
+      "toasts": {
+        "created": "环境变量已创建",
+        "updated": "环境变量已更新",
+        "deleted": "环境变量已删除",
+        "error": "操作失败，请稍后重试",
+        "refreshed": "环境变量已刷新",
+        "keyRequired": "变量名不能为空",
+        "copied": "已复制",
+        "copyFailed": "复制失败"
+      },
+      "scopeLabel": "作用域",
+      "scope": {
+        "system": "系统",
+        "user": "个人",
+        "global": "全局变量",
+        "mcp": "MCP 变量"
+      }
+    },
+    "tags": {
+      "system": "系统预设",
+      "user": "我的技能"
+    },
+    "actions": {
+      "processing": "处理中..."
+    },
+    "scheduledTasks": {
+      "title": "定时任务",
+      "description": "设置自动化任务调度和执行计划",
+      "feature1": "Cron 表达式支持",
+      "feature2": "任务历史追踪",
+      "feature3": "失败重试机制",
+      "action": "创建任务",
+      "page": {
+        "title": "定时任务",
+        "create": "创建任务",
+        "createTitle": "创建定时任务",
+        "trigger": "立即执行",
+        "empty": "暂无定时任务"
+      },
+      "fields": {
+        "name": "名称",
+        "cron": "Cron 表达式",
+        "timezone": "时区",
+        "prompt": "任务内容",
+        "enabled": "启用",
+        "enabledHelp": "关闭后不会自动触发，但仍可手动执行。",
+        "reuseSession": "复用会话/工作区",
+        "reuseSessionHelp": "开启后会复用同一个工作区，生成的文件会持续保留。",
+        "nextRunAt": "下次执行时间",
+        "lastStatus": "最近状态",
+        "actions": "操作"
+      },
+      "placeholders": {
+        "name": "例如：每日构建",
+        "prompt": "输入定时任务要执行的内容..."
+      },
+      "toasts": {
+        "created": "定时任务已创建",
+        "updated": "定时任务已更新",
+        "deleted": "定时任务已删除",
+        "triggered": "已触发执行",
+        "error": "操作失败，请稍后重试"
+      }
+    },
+    "more": {
+      "title": "更多",
+      "description": "探索更多功能和扩展",
+      "feature1": "插件市场",
+      "feature2": "集成指南",
+      "feature3": "API 文档",
+      "action": "了解更多"
+    },
+    "skillsPage": {
+      "header": {
+        "title": "技能商店",
+        "subtitle": "探索和管理 AI 能力"
+      },
+      "items": {
+        "webSearch": {
+          "name": "Web Search web搜索",
+          "description": "执行实时网络搜索，获取互联网上的最新信息。"
+        },
+        "codeExecution": {
+          "name": "Code Execution 代码执行",
+          "description": "在沙箱环境中安全地执行 Python 代码，进行计算或数据分析。"
+        },
+        "imageGeneration": {
+          "name": "Image Generation 图像生成",
+          "description": "使用先进的 AI 模型根据文本描述生成高质量图像。"
+        },
+        "textAnalysis": {
+          "name": "Text Analysis 文本分析",
+          "description": "分析文本内容的情感、实体和语法。"
+        },
+        "dataVisualization": {
+          "name": "Data Visualization 数据可视化",
+          "description": "从数据集创建图表，以获得更好的洞察力。"
+        }
+      }
+    },
+    "skillsManager": {
+      "stats": {
+        "available": "可用技能",
+        "installed": "已安装",
+        "enabled": "已启用"
+      },
+      "section": {
+        "title": "Skills"
+      },
+      "scope": {
+        "system": "系统",
+        "user": "个人"
+      },
+      "fields": {
+        "id": "id"
+      },
+      "actions": {
+        "install": "安装",
+        "uninstall": "卸载"
+      },
+      "toasts": {
+        "loadError": "加载技能列表失败",
+        "actionError": "操作失败，请稍后再试",
+        "installed": "技能已安装",
+        "uninstalled": "技能已卸载",
+        "enabled": "技能已启用",
+        "disabled": "技能已停用"
+      },
+      "empty": "暂无技能"
+    },
+    "skillsImport": {
+      "title": "导入技能",
+      "tabs": {
+        "zip": "上传压缩包",
+        "github": "GitHub 地址"
+      },
+      "fields": {
+        "zip": "Zip 文件",
+        "githubUrl": "GitHub 公共仓库地址",
+        "nameOverride": "技能名称"
+      },
+      "placeholders": {
+        "githubUrl": "https://github.com/owner/repo",
+        "name": "例如：my-skill"
+      },
+      "hints": {
+        "github": "默认尝试 main/master 分支（仅支持 github.com 公共仓库）",
+        "nameRequired": "检测到 SKILL.md 位于根目录，必须手动填写技能名称"
+      },
+      "actions": {
+        "back": "返回",
+        "discover": "解析",
+        "discovering": "解析中...",
+        "commit": "导入并安装",
+        "committing": "导入中..."
+      },
+      "preview": {
+        "found": "发现",
+        "items": "个技能定义",
+        "overwrite": "将覆盖",
+        "overwriteItems": "个同名技能",
+        "willOverwrite": "将覆盖",
+        "root": "根目录",
+        "path": "路径",
+        "unnamed": "未命名",
+        "pagination": {
+          "range": "显示 {{from}}-{{to}} / {{total}}",
+          "page": "第 {{page}} / {{pages}} 页",
+          "prev": "上一页",
+          "next": "下一页"
+        },
+        "selection": {
+          "selectPage": "全选本页",
+          "clearPage": "取消本页全选",
+          "selectAll": "全选全部",
+          "clearAll": "取消全选"
+        }
+      },
+      "result": {
+        "title": "导入结果",
+        "success": "成功",
+        "failed": "失败"
+      },
+      "toasts": {
+        "missingZip": "请选择一个 zip 文件",
+        "missingGithubUrl": "请输入 GitHub 地址",
+        "discovered": "解析成功，请确认要导入的技能",
+        "discoverError": "解析失败，请稍后重试",
+        "committed": "技能导入成功",
+        "commitError": "导入失败，请稍后重试",
+        "partialFailed": "部分技能导入失败，请查看详情"
+      }
+    },
+    "mcpLibrary": {
+      "header": {
+        "title": "MCP 服务器",
+        "subtitle": "管理所有 Model Context Protocol 集成",
+        "settings": "全局设置"
+      },
+      "status": {
+        "enabled": "已启用",
+        "disabled": "未启用"
+      },
+      "envRequired": "需配置密钥",
+      "descriptionFallback": "暂无描述",
+      "empty": "暂时没有 MCP 预设",
+      "actions": {
+        "enable": "启用",
+        "disable": "停用",
+        "settings": "设置",
+        "configure": "配置 MCP 服务器"
+      },
+      "dialog": {
+        "title": "MCP 标题 (唯一)",
+        "displayName": "显示名称",
+        "jsonConfig": "完整的 JSON 配置",
+        "required": "必填"
+      },
+      "sections": {
+        "status": "运行状态",
+        "statusHint": "切换此 MCP 服务器的启用状态",
+        "envVars": "环境变量",
+        "envVarsHint": "填写此预设需要的 API Key 或密钥"
+      },
+      "fields": {
+        "transport": "传输协议",
+        "category": "分类",
+        "version": "版本",
+        "source": "来源"
+      },
+      "toasts": {
+        "enabled": "已启用",
+        "disabled": "已停用",
+        "error": "操作失败，请稍后重试"
+      }
+    }
+  },
+  "project": {
+    "subtitle": "{{count}} 个任务",
+    "share": "分享项目",
+    "settings": "项目设置",
+    "rename": "重命名项目",
+    "renameDescription": "请输入新的项目名称",
+    "nameLabel": "项目名称",
+    "namePlaceholder": "请输入项目名称",
+    "delete": "删除项目",
+    "deleteDescription": "删除项目后，项目中的所有任务将回到任务清单。",
+    "deleteConfirm": "删除"
+  },
+  "userMenu": {
+    "credits": "积分",
+    "home": "项目官网",
+    "settings": "设置",
+    "logout": "退出登录"
+  },
+  "pending": {
+    "queued": "个排队中",
+    "pending": "等待中",
+    "modify": "修改",
+    "send": "立即发送",
+    "delete": "删除"
+  },
+  "common": {
+    "cancel": "取消",
+    "create": "创建",
+    "delete": "删除",
+    "save": "保存"
+  }
+}
