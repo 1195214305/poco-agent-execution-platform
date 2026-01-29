@@ -10,6 +10,7 @@ from app.schemas.input_file import InputFile
 class TaskConfig(BaseModel):
     """Task configuration."""
 
+    model: str | None = None  # 用户选择的模型，如 claude-sonnet-4-5-20250929
     repo_url: str | None = None
     git_branch: str = "main"
     # MCP server enable/disable toggles (true=enabled, false=disabled).

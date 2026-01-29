@@ -51,25 +51,25 @@ export const TASK_STATUS_META: Record<
 // Chat-related constants
 export const AVAILABLE_MODELS: ModelInfo[] = [
   {
-    id: "claude-sonnet-4.5",
+    id: "claude-sonnet-4-5-20250929",
     name: "Claude Sonnet 4.5",
-    description: "平衡速度和智能",
+    description: "平衡速度和智能，推荐日常使用",
     icon: "⚡",
     provider: "anthropic",
   },
   {
-    id: "claude-opus-4.5",
+    id: "claude-opus-4-5-20251101",
     name: "Claude Opus 4.5",
-    description: "最强大的模型",
+    description: "最强大的模型，适合复杂任务",
     icon: "🚀",
     provider: "anthropic",
   },
   {
-    id: "gpt-4-turbo",
-    name: "GPT-4 Turbo",
-    description: "快速高效",
-    icon: "🧠",
-    provider: "openai",
+    id: "claude-haiku-4-5-20251001",
+    name: "Claude Haiku 4.5",
+    description: "快速轻量，适合简单任务",
+    icon: "🌸",
+    provider: "anthropic",
   },
 ];
 

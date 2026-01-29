@@ -190,6 +190,7 @@ class RunPullService:
 
         container_mode = config_snapshot.get("container_mode", "ephemeral")
         container_id = config_snapshot.get("container_id")
+        model = config_snapshot.get("model")
 
         callback_url = f"{self.settings.callback_base_url}/api/v1/callback"
         ctx = {
@@ -258,6 +259,7 @@ class RunPullService:
                 user_id=user_id,
                 container_mode=container_mode,
                 container_id=container_id,
+                model=model,
             )
             logger.info(
                 "timing",

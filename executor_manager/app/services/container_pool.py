@@ -34,6 +34,7 @@ class ContainerPool:
         user_id: str,
         container_mode: str = "ephemeral",
         container_id: str | None = None,
+        model: str | None = None,
     ) -> tuple[str, str]:
         """Get or create container.
 
@@ -42,6 +43,7 @@ class ContainerPool:
             user_id: User ID
             container_mode: ephemeral | persistent
             container_id: Existing container ID to reuse
+            model: Optional model override from user selection
 
         Returns:
             (executor_url, container_id)
@@ -130,7 +132,7 @@ class ContainerPool:
             environment={
                 "ANTHROPIC_AUTH_TOKEN": self.settings.anthropic_token,
                 "ANTHROPIC_BASE_URL": self.settings.anthropic_base_url,
-                "DEFAULT_MODEL": self.settings.default_model,
+                "DEFAULT_MODEL": model or self.settings.default_model,
                 "WORKSPACE_PATH": "/workspace",
                 "USER_ID": user_id,
                 "SESSION_ID": session_id,

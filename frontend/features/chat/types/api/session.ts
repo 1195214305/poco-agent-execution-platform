@@ -84,6 +84,7 @@ export interface InputFile {
 }
 
 export interface TaskConfig {
+  model?: string | null;  // 用户选择的模型
   repo_url?: string | null;
   git_branch?: string; // defaults to "main"
   /** MCP server enable/disable toggles (true=enabled, false=disabled).

@@ -17,6 +17,9 @@ import { useAppShell } from "@/components/shared/app-shell-context";
 import { scheduledTasksService } from "@/features/scheduled-tasks/services/scheduled-tasks-service";
 import { toast } from "sonner";
 import type { TaskConfig } from "@/features/chat/types/api/session";
+import { ModelSelector } from "@/features/chat/components/chat/model-selector";
+import { AVAILABLE_MODELS } from "@/features/home/model/constants";
+import type { ModelInfo } from "@/types";
 
 export function HomePageClient() {
   const { t } = useT("translation");
@@ -27,6 +30,7 @@ export function HomePageClient() {
   const [isSubmitting, setIsSubmitting] = React.useState(false);
   const [isInputFocused, setIsInputFocused] = React.useState(false);
   const [mode, setMode] = React.useState<ComposerMode>("task");
+  const [selectedModel, setSelectedModel] = React.useState<ModelInfo>(AVAILABLE_MODELS[0]);
   const textareaRef = React.useRef<HTMLTextAreaElement>(null);
 
   useAutosizeTextarea(textareaRef, inputValue);
@@ -55,6 +59,7 @@ export function HomePageClient() {
       try {
         // Build config object (shared by plan/task, and also used to pin scheduled task config)
         const config: TaskConfig & Record<string, unknown> = {};
+        config.model = selectedModel.id;
         if (inputFiles.length > 0) {
           config.input_files = inputFiles;
         }
@@ -138,6 +143,11 @@ export function HomePageClient() {
             <h1 className="text-3xl font-medium tracking-tight text-foreground">
               {t("hero.title")}
             </h1>
+          </div>
+
+          {/* 模型选择器 */}
+          <div className="mb-4 flex justify-center">
+            <ModelSelector model={selectedModel} onChange={setSelectedModel} />
           </div>
 
           <TaskComposer

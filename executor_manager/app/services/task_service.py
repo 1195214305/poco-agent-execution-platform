@@ -96,6 +96,7 @@ class TaskService:
             container_url = None
             container_id = config.get("container_id")
             container_mode = config.get("container_mode", "ephemeral")
+            model = config.get("model")
 
             if container_id or container_mode == "persistent":
                 container_pool = TaskDispatcher.get_container_pool()
@@ -108,6 +109,7 @@ class TaskService:
                     user_id=user_id,
                     container_mode=container_mode,
                     container_id=container_id,
+                    model=model,
                 )
                 logger.info(
                     "timing",
