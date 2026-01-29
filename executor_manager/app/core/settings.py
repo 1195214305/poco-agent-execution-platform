@@ -94,7 +94,7 @@ class Settings(BaseSettings):
     )
     max_executor_containers: int = Field(default=10, alias="MAX_EXECUTOR_CONTAINERS")
     executor_image: str = Field(
-        default="opencowork/executor:latest", alias="EXECUTOR_IMAGE"
+        default="ghcr.io/poco-ai/poco-executor:latest", alias="EXECUTOR_IMAGE"
     )
     # When the manager spawns executor containers via the Docker daemon, it maps the executor
     # service to a host port and then calls back into it. This host must be reachable from the

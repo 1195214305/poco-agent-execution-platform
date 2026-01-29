@@ -102,7 +102,9 @@ services:
     # Default to pulling from GHCR; override via EXECUTOR_MANAGER_IMAGE if needed.
     image: ${EXECUTOR_MANAGER_IMAGE:-ghcr.io/poco-ai/poco-executor-manager:latest}
     restart: unless-stopped
-    user: "${EXECUTOR_UID:-1000}:${EXECUTOR_GID:-1000}"
+    # 注意: 默认使用 root 用户以避免权限问题
+    # 如需使用非 root 用户，请设置 EXECUTOR_UID 和 EXECUTOR_GID 并确保目录权限正确
+    user: "${EXECUTOR_UID:-0}:${EXECUTOR_GID:-0}"
     depends_on:
       backend:
         condition: service_started
@@ -127,7 +129,8 @@ services:
       # Manager accesses executor containers through published host ports.
       EXECUTOR_PUBLISHED_HOST: ${EXECUTOR_PUBLISHED_HOST:-host.docker.internal}
 
-      WORKSPACE_ROOT: ${PWD}/tmp_workspace
+      # 工作空间根目录 - 容器内的固定路径
+      WORKSPACE_ROOT: /tmp_workspace
 
       MAX_CONCURRENT_TASKS: ${MAX_CONCURRENT_TASKS:-5}
       TASK_PULL_ENABLED: ${TASK_PULL_ENABLED:-true}
@@ -157,7 +160,8 @@ services:
       - "${DOCKER_GID:-0}"
     volumes:
       - /var/run/docker.sock:/var/run/docker.sock
-      - ./tmp_workspace:${PWD}/tmp_workspace
+      # 工作空间目录挂载 - 宿主机 ./tmp_workspace 映射到容器内 /tmp_workspace
+      - ./tmp_workspace:/tmp_workspace
     extra_hosts:
       - "host.docker.internal:host-gateway"
     ports:

@@ -119,7 +119,8 @@ docker compose up -d
 
 3. 工作区目录（Workspace）：
 
-- Compose 固定使用 `${PWD}/tmp_workspace` 作为 `WORKSPACE_ROOT`
+- 容器内使用固定路径 `/tmp_workspace` 作为 `WORKSPACE_ROOT`
+- 宿主机目录 `./tmp_workspace` 会被挂载到容器的 `/tmp_workspace`
 - 该目录会被 Executor Manager 创建的 executor 容器以 bind mount 方式挂载到 `/workspace`
 - `tmp_workspace/` 在仓库里已存在，并且通过 `tmp_workspace/.gitignore` 忽略内容，不会污染 git
 
